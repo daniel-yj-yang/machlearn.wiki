@@ -1,2 +1,2 @@
-pyml is a Python library for machine learning
+Welcome to the wiki of pyml, a Python library for machine learning
 
